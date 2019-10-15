@@ -1,1 +1,1 @@
-Welcome to the sonar-devon-plugin wiki!
+Welcome to the sonar-devon4j-plugin wiki!
